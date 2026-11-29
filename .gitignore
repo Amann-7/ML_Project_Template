@@ -1,13 +1,28 @@
+# Python
 __pycache__/
 *.py[cod]
-.venv/
-venv/
-.ipynb_checkpoints/
-.env
 *.log
 
-data/raw/*
-data/processed/*
+# Environments
+.venv/
+venv/
+.env
 
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Models
 models/*
+!models/.gitkeep
+
+# Outputs
 outputs/*
+!outputs/figures/
+outputs/figures/*
+!outputs/figures/.gitkeep
